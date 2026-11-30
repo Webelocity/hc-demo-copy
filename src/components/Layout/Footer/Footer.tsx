@@ -272,14 +272,14 @@ export default function Footer() {
           </span>
           <span className="flex gap-1">
             <p className="text-[0.75rem] font-semibold ">
-              Designed & Developed by
+              Powered by
             </p>
             <Link
               className="text-[0.75rem] underline"
               target="_blank"
-              href="https://www.webelocity.io/"
+              href="https://www.toolswift.ai/"
             >
-              Webelocity
+              ToolSwift
             </Link>
           </span>
 
